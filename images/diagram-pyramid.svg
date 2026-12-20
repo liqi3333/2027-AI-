@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="860" height="470" fill="#ffffff"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#24292f">AI 世界的三层人：99% · 1% · 0.0001%</text>
+
+  <!-- 金字塔 -->
+  <polygon points="280,70 355,190 205,190" fill="#f0b429"/>
+  <polygon points="205,190 355,190 428,305 132,305" fill="#4a90d9"/>
+  <polygon points="132,305 428,305 500,420 60,420" fill="#b8d4f0"/>
+  <text x="280" y="165" text-anchor="middle" font-size="15" font-weight="bold" fill="#5c4a00">0.0001%</text>
+  <text x="280" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">1%</text>
+  <text x="280" y="380" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a4f8b">99%</text>
+
+  <!-- 引线 -->
+  <line x1="330" y1="130" x2="560" y2="130" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="390" y1="247" x2="560" y2="247" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="460" y1="362" x2="560" y2="362" stroke="#8c959f" stroke-width="1.5"/>
+
+  <!-- 注释 -->
+  <text x="572" y="124" font-size="16" font-weight="bold" fill="#24292f">0.0001% · 金字塔尖</text>
+  <text x="572" y="146" font-size="13" fill="#57606a">全球顶尖实验室，抢先用上未发布模型，</text>
+  <text x="572" y="164" font-size="13" fill="#57606a">提前证定理、设计新分子、窥见新规律</text>
+
+  <text x="572" y="241" font-size="16" font-weight="bold" fill="#24292f">1% · AI 原生加速器层</text>
+  <text x="572" y="263" font-size="13" fill="#57606a">全面拥抱 AI 原生工作流，活在指数轨道上，</text>
+  <text x="572" y="281" font-size="13" fill="#57606a">重塑物理世界，通吃市场</text>
+
+  <text x="572" y="356" font-size="16" font-weight="bold" fill="#24292f">99% · 线性世界</text>
+  <text x="572" y="378" font-size="13" fill="#57606a">日常用用 ChatGPT / Claude，</text>
+  <text x="572" y="396" font-size="13" fill="#57606a">过着大致线性的生活</text>
+
+  <text x="430" y="452" text-anchor="middle" font-size="12" fill="#8c959f">两拨人终将在某个节点（两年？五年？）重新并轨：线性运转者无法与指数级对手竞争</text>
+</svg>

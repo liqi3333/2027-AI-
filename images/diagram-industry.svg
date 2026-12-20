@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="900" height="550" fill="#ffffff"/>
+  <text x="450" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#24292f">产业格局演变：七大趋势</text>
+
+  <!-- 卡片 1：AI 生物制药 -->
+  <g transform="translate(23,70)">
+    <rect width="200" height="150" rx="10" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="14" fill="#0969da"/>
+    <text x="26" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+    <text x="48" y="34" font-size="15" font-weight="bold" fill="#24292f">AI 生物制药</text>
+    <line x1="16" y1="52" x2="184" y2="52" stroke="#eaeef2" stroke-width="1.5"/>
+    <text x="16" y="76" font-size="12" fill="#57606a">十年后最大药企将是 AI 原生</text>
+    <text x="16" y="98" font-size="12" fill="#57606a">监管与临床试验是天然减速带</text>
+  </g>
+
+  <!-- 卡片 2：硬核生物黑客 -->
+  <g transform="translate(241,70)">
+    <rect width="200" height="150" rx="10" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="14" fill="#1a7f37"/>
+    <text x="26" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+    <text x="48" y="34" font-size="15" font-weight="bold" fill="#24292f">硬核生物黑客</text>
+    <line x1="16" y1="52" x2="184" y2="52" stroke="#eaeef2" stroke-width="1.5"/>
+    <text x="16" y="76" font-size="12" fill="#57606a">个人上传分子结构，定制药物</text>
+    <text x="16" y="98" font-size="12" fill="#57606a">开源生物模型普及后激进爆发</text>
+  </g>
+
+  <!-- 卡片 3：大合流时代 -->
+  <g transform="translate(459,70)">
+    <rect width="200" height="150" rx="10" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="14" fill="#8250df"/>
+    <text x="26" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">3</text>
+    <text x="48" y="34" font-size="15" font-weight="bold" fill="#24292f">大合流时代</text>
+    <line x1="16" y1="52" x2="184" y2="52" stroke="#eaeef2" stroke-width="1.5"/>
+    <text x="16" y="76" font-size="12" fill="#57606a">编程/安全/搜索/电商边界模糊</text>
+    <text x="16" y="98" font-size="12" fill="#57606a">行业迎来并购潮，大批公司出局</text>
+  </g>
+
+  <!-- 卡片 4：硬件与协同设计 -->
+  <g transform="translate(677,70)">
+    <rect width="200" height="150" rx="10" fill="#ffffff" stroke="#e16f24" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="14" fill="#e16f24"/>
+    <text x="26" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">4</text>
+    <text x="48" y="34" font-size="15" font-weight="bold" fill="#24292f">硬件与协同设计</text>
+    <line x1="16" y1="52" x2="184" y2="52" stroke="#eaeef2" stroke-width="1.5"/>
+    <text x="16" y="76" font-size="12" fill="#57606a">算子护城河变薄：几天写就</text>
+    <text x="16" y="98" font-size="12" fill="#57606a">协同设计普及，芯片更易替代</text>
+  </g>
+
+  <!-- 卡片 5：AI 对冲基金 -->
+  <g transform="translate(132,248)">
+    <rect width="200" height="150" rx="10" fill="#ffffff" stroke="#cf222e" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="14" fill="#cf222e"/>
+    <text x="26" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">5</text>
+    <text x="48" y="34" font-size="15" font-weight="bold" fill="#24292f">AI 对冲基金</text>
+    <line x1="16" y1="52" x2="184" y2="52" stroke="#eaeef2" stroke-width="1.5"/>
+    <text x="16" y="76" font-size="12" fill="#57606a">最强玩家仍是 Jane Street 级</text>
+    <text x="16" y="98" font-size="12" fill="#57606a">终局：算力与智力军备竞赛</text>
+  </g>
+
+  <!-- 卡片 6：开源与开放权重 -->
+  <g transform="translate(350,248)">
+    <rect width="200" height="150" rx="10" fill="#ffffff" stroke="#0d7a72" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="14" fill="#0d7a72"/>
+    <text x="26" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">6</text>
+    <text x="48" y="34" font-size="15" font-weight="bold" fill="#24292f">开源与开放权重</text>
+    <line x1="16" y1="52" x2="184" y2="52" stroke="#eaeef2" stroke-width="1.5"/>
+    <text x="16" y="76" font-size="12" fill="#57606a">落后闭源 2-3 个季度</text>
+    <text x="16" y="98" font-size="12" fill="#57606a">创业落地关键，监管风险仍存</text>
+  </g>
+
+  <!-- 卡片 7：各国如何站位 -->
+  <g transform="translate(568,248)">
+    <rect width="200" height="150" rx="10" fill="#ffffff" stroke="#9a6700" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="14" fill="#9a6700"/>
+    <text x="26" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">7</text>
+    <text x="48" y="34" font-size="15" font-weight="bold" fill="#24292f">各国如何站位</text>
+    <line x1="16" y1="52" x2="184" y2="52" stroke="#eaeef2" stroke-width="1.5"/>
+    <text x="16" y="76" font-size="12" fill="#57606a">能源充沛国适合建数据中心</text>
+    <text x="16" y="98" font-size="12" fill="#57606a">想透本国在大迁徙中的位置</text>
+  </g>
+
+  <!-- 底部合流逻辑横幅 -->
+  <rect x="60" y="430" width="780" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="450" y="455" text-anchor="middle" font-size="14" font-weight="bold" fill="#24292f">合流逻辑：资本 → Token → 智力，规模滚起规模，强者恒强</text>
+  <text x="450" y="477" text-anchor="middle" font-size="12" fill="#57606a">握有巨额融资的玩家将迅速整合分散市场；边界消失之处，并购潮涌现</text>
+
+  <text x="450" y="528" text-anchor="middle" font-size="11" fill="#8c959f">编者配图 · 依据原文"垂直整合的 AI 生物制药""大合流时代""AI 对冲基金"等产业小节归纳</text>
+</svg>

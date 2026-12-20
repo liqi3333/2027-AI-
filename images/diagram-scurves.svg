@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <marker id="ax2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#24292f">层层叠加的 S 曲线：各学科先后"突然跑通"</text>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="420" x2="750" y2="420" stroke="#57606a" stroke-width="1.5" marker-end="url(#ax2)"/>
+  <line x1="60" y1="420" x2="60" y2="60" stroke="#57606a" stroke-width="1.5" marker-end="url(#ax2)"/>
+  <text x="740" y="445" text-anchor="end" font-size="13" fill="#57606a">时间 →</text>
+  <text x="52" y="75" text-anchor="end" font-size="13" fill="#57606a">能力</text>
+
+  <!-- 2027 参考线 -->
+  <line x1="600" y1="60" x2="600" y2="420" stroke="#d1242f" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="600" y="52" text-anchor="middle" font-size="14" font-weight="bold" fill="#d1242f">2027</text>
+
+  <!-- S 曲线：起点 x0，基线 y=400，顶部 y≈120 -->
+  <path d="M90,400 C150,398 180,390 200,340 C225,275 240,180 330,120" fill="none" stroke="#0969da" stroke-width="3"/>
+  <path d="M200,400 C260,398 290,390 310,340 C335,275 350,180 440,120" fill="none" stroke="#1a7f37" stroke-width="3"/>
+  <path d="M310,400 C370,398 400,390 420,340 C445,275 460,180 550,120" fill="none" stroke="#8250df" stroke-width="3"/>
+  <path d="M420,400 C480,398 510,390 530,340 C555,275 570,180 660,120" fill="none" stroke="#e16f24" stroke-width="3"/>
+  <path d="M520,400 C580,398 610,390 630,340 C655,275 670,180 750,130" fill="none" stroke="#bf3989" stroke-width="3"/>
+
+  <!-- 领域标签 -->
+  <text x="300" y="102" text-anchor="middle" font-size="14" font-weight="bold" fill="#0969da">数学（已跑通）</text>
+  <text x="410" y="102" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a7f37">生物学</text>
+  <text x="520" y="102" text-anchor="middle" font-size="14" font-weight="bold" fill="#8250df">机器人</text>
+  <text x="628" y="102" text-anchor="middle" font-size="14" font-weight="bold" fill="#e16f24">物理 / 材料</text>
+  <text x="742" y="112" text-anchor="end" font-size="14" font-weight="bold" fill="#bf3989">建筑 / 工程</text>
+
+  <text x="400" y="470" text-anchor="middle" font-size="12" fill="#8c959f">能力一跨过临界点，整个行业瞬间翻转；2027 年将有更多领域迎来"突然跑通"的时刻</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <marker id="axisArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#57606a"/>
+    </marker>
+    <marker id="gapArrow" markerWidth="8" markerHeight="8" refX="4" refY="7" orient="auto">
+      <path d="M0,0 L4,7 L8,0" fill="none" stroke="#d1242f" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="800" height="470" fill="#ffffff"/>
+  <text x="400" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#24292f">指数级能力 vs 线性传播：裂出两道鸿沟</text>
+
+  <!-- 鸿沟阴影带 -->
+  <path d="M80,380 C300,370 500,300 700,80 L700,230 L80,380 Z" fill="#0969da" opacity="0.10"/>
+  <path d="M80,380 L700,230 L700,300 L80,380 Z" fill="#e16f24" opacity="0.13"/>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="400" x2="745" y2="400" stroke="#57606a" stroke-width="1.5" marker-end="url(#axisArrow)"/>
+  <line x1="60" y1="400" x2="60" y2="55" stroke="#57606a" stroke-width="1.5" marker-end="url(#axisArrow)"/>
+  <text x="735" y="428" text-anchor="end" font-size="13" fill="#57606a">时间 →</text>
+  <text x="52" y="70" text-anchor="end" font-size="13" fill="#57606a">水平</text>
+
+  <!-- 三条曲线 -->
+  <path d="M80,380 C300,370 500,300 700,80" fill="none" stroke="#0969da" stroke-width="3.5"/>
+  <line x1="80" y1="380" x2="700" y2="230" stroke="#e16f24" stroke-width="3"/>
+  <line x1="80" y1="380" x2="700" y2="300" stroke="#6e7781" stroke-width="3" stroke-dasharray="7 5"/>
+
+  <!-- 曲线标注 -->
+  <text x="695" y="105" text-anchor="end" font-size="14" font-weight="bold" fill="#0969da">AI 能力增长（指数级）</text>
+  <text x="695" y="215" text-anchor="end" font-size="14" font-weight="bold" fill="#e16f24">信息传播（线性）</text>
+  <text x="695" y="330" text-anchor="end" font-size="14" font-weight="bold" fill="#6e7781">真实落地部署（更慢）</text>
+
+  <!-- 鸿沟箭头 -->
+  <line x1="560" y1="212" x2="560" y2="258" stroke="#d1242f" stroke-width="2" marker-start="url(#gapArrow)" marker-end="url(#gapArrow)"/>
+  <text x="548" y="240" text-anchor="end" font-size="14" font-weight="bold" fill="#d1242f">认知鸿沟</text>
+  <line x1="640" y1="250" x2="640" y2="303" stroke="#d1242f" stroke-width="2" marker-start="url(#gapArrow)" marker-end="url(#gapArrow)"/>
+  <text x="628" y="282" text-anchor="end" font-size="14" font-weight="bold" fill="#d1242f">落地鸿沟</text>
+
+  <text x="400" y="455" text-anchor="middle" font-size="12" fill="#8c959f">顶尖实验室 → 湾区 AI 圈 → 科技行业 → 外部世界：每一层都在掉队，落地比听说更慢</text>
+</svg>

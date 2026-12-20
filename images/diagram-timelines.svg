@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <text x="400" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#24292f">时间错位：三拨人，三条时间线</text>
+
+  <!-- 现在参考线 -->
+  <line x1="430" y1="62" x2="430" y2="352" stroke="#d1242f" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="430" y="54" text-anchor="middle" font-size="14" font-weight="bold" fill="#d1242f">现在</text>
+
+  <!-- 99% _band：滞后 -->
+  <rect x="70" y="90" width="260" height="58" rx="8" fill="#b8d4f0"/>
+  <polygon points="330,90 362,119 330,148" fill="#b8d4f0"/>
+  <text x="196" y="114" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a4f8b">99% · 线性世界</text>
+  <text x="196" y="136" text-anchor="middle" font-size="12" fill="#33517a">活在一两年前的世界</text>
+
+  <!-- 1% 带：当下 -->
+  <rect x="300" y="180" width="260" height="58" rx="8" fill="#4a90d9"/>
+  <polygon points="560,180 592,209 560,238" fill="#4a90d9"/>
+  <text x="426" y="204" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">1% · AI 原生层</text>
+  <text x="426" y="226" text-anchor="middle" font-size="12" fill="#dbeafe">活在当下，指数级轨道</text>
+
+  <!-- 0.0001% 带：超前 -->
+  <rect x="520" y="270" width="220" height="58" rx="8" fill="#f0b429"/>
+  <polygon points="740,270 772,299 740,328" fill="#f0b429"/>
+  <text x="626" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#5c4a00">0.0001% · 顶尖层</text>
+  <text x="626" y="316" text-anchor="middle" font-size="12" fill="#6e5b00">已经活在未来</text>
+
+  <text x="400" y="392" text-anchor="middle" font-size="13" fill="#57606a">《迷宫女士》式的后奇点体感：处在完全不同历史阶段的社会，被叠放在同一个时空里</text>
+</svg>
